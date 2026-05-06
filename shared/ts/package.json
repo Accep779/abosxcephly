@@ -1,0 +1,27 @@
+{
+  "name": "@platform/shared-ts",
+  "version": "0.1.0",
+  "description": "Shared TypeScript primitives for the platform — extracted, generalised, dependency-injected.",
+  "type": "module",
+  "main": "index.ts",
+  "exports": {
+    "./session-lane": "./session-lane/index.ts",
+    "./policy-engine": "./policy-engine/index.ts",
+    "./tool-registry": "./tool-registry/index.ts",
+    "./privacy-router": "./privacy-router/index.ts",
+    "./agent-brain": "./agent-brain/index.ts",
+    "./channel-router": "./channel-router/index.ts"
+  },
+  "dependencies": {
+    "ioredis": "^5.0.0",
+    "zod": "^3.22.0",
+    "zod-to-json-schema": "^3.22.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/node": "^20.0.0"
+  },
+  "peerDependencies": {
+    "ioredis": ">=5.0.0"
+  }
+}

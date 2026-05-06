@@ -1,0 +1,3 @@
+# Requirements for durable-workflow example
+../../..
+temporalio>=1.0.0

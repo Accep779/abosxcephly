@@ -1,0 +1,21 @@
+{
+  "name": "simple-agent-example",
+  "version": "0.1.0",
+  "description": "Minimal AgentBrain with two tools — the absolute floor to get started",
+  "private": true,
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "start": "npx tsx index.ts"
+  },
+  "dependencies": {
+    "@agentic-core/engine": "*",
+    "ioredis": "^5.3.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^0.20.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}

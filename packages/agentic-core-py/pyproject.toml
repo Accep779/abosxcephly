@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling", "hatch-vcs"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agentic-core"
+version = "0.1.0"
+description = "Durable workflow execution, serialised agent context, and sovereign policy gating — open framework"
+readme = "README.md"
+license = "Apache-2.0"
+homepage = "https://github.com/agentic-core/engine"
+repository = { type = "git", url = "https://github.com/agentic-core/engine.git" }
+authors = [
+    { name = "agentic-core", email = "dev@agentic-core.ai" }
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+keywords = ["ai", "agent", "workflow", "durable-execution", "policy-engine", "llm"]
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=0.20.0"]
+openai = ["openai>=1.12.0"]
+redis = ["redis>=5.0.0"]
+temporal = ["temporalio>=1.0.0"]
+all = [
+    "anthropic>=0.20.0",
+    "openai>=1.12.0",
+    "redis>=5.0.0",
+    "temporalio>=1.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/agentic-core/engine"
+Documentation = "https://github.com/agentic-core/engine#readme"
+Repository = "https://github.com/agentic-core/engine.git"
+
+[tool.hatch.build.targets.wheel]
+packages = ["agentic_core"]
+
+[tool.hatch.build.targets.sdist]
+include = ["agentic_core", "README.md", "CHANGELOG.md"]

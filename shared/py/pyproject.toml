@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "platform-shared"
+version = "0.1.0"
+description = "Shared Python primitives for the platform — extracted, generalised, dependency-injected."
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0,<3.0",
+    "temporalio>=1.4.0,<2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-asyncio>=0.21",
+]
+
+[tool.setuptools.packages.find]
+include = [
+    "temporal_workflow*",
+    "autonomy_threshold*",
+    "skill_registry*",
+    "audit_agents*",
+    "shared_models*",
+    "idempotency*",
+]

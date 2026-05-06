@@ -1,0 +1,3 @@
+# Requirements for simple-audit example
+../../..  # Use monorepo shared/py for local development
+anthropic>=0.20.0
